@@ -59,9 +59,9 @@ section {
 }
 
 .content {
-  display: flex;           /* makes image and cards side by side */
-  align-items: flex-start; /* align them at the top */
-  gap: 20px;               /* space between image and cards */
+  display: flex;          
+  align-items: flex-start; 
+  gap: 20px;            
 }
 
 .lesson-cards {
@@ -126,16 +126,17 @@ nav ul li a.active {
 }
 
 .content {
-  display: flex;            /* makes content a flex container */
-  justify-content: center;  /* centers items horizontally */
-  align-items: center;      /* centers items vertically if container has height */
-  height: 100%;             /* optional: take full height of parent */
+  display: flex;            
+  justify-content: center; 
+  align-items: center;    
+  height: 100%;          
 }
 
 .content img {
-  max-width: 100%;          /* optional: make responsive */
+  max-width: 100%;    
   height: auto;
 }
+
 
 
 
